@@ -1,2 +1,1 @@
-# BBG_Test
-NO
+该仓库是新建用于测试CODEX模型
